@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Orca — HonterX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top">HonterX<span class="nav-orca">Orca</span></a>
+    <nav class="nav-links">
+      <a href="#manifesto">The Sea</a>
+      <a href="#craft">Craft</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#specs">Details</a>
+    </nav>
+    <a class="nav-cta" href="#preorder">Preorder</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto">
+    <source src="HERO.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-fade"></div>
+
+  <div class="hero-content">
+    <p class="hero-sub reveal">Engineered warmth, organic softness, the quiet power of the sea.</p>
+    <a class="hero-btn reveal" href="#preorder">Preorder the drop</a>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-inner">
+    <p class="eyebrow reveal">Why the sea</p>
+    <h2 class="manifesto-text reveal">Relentless, patient, deep. The sea made the Orca.</h2>
+    <p class="manifesto-body reveal">This collection belongs to the sea. Strength that stays soft, warmth that never weighs you down.</p>
+  </div>
+</section>
+
+<!-- ============ CRAFT (scroll-scrubbed video) ============ -->
+<section class="craft" id="craft">
+  <div class="craft-sticky">
+    <video class="craft-video" muted playsinline preload="auto">
+      <source src="craft.mp4" type="video/mp4" />
+    </video>
+    <div class="craft-overlay">
+      <p class="eyebrow craft-eyebrow">Crafted in the round</p>
+    </div>
+
+    <!-- feature callouts revealed at scroll milestones -->
+    <div class="craft-feature pos-1" data-at="0.15">
+      <span class="craft-feature-num">01</span>
+      <h3>Regular fit, raglan sleeves</h3>
+      <p>A clean, easy silhouette with raglan seams that move with the shoulder, no pull, no drag.</p>
+    </div>
+    <div class="craft-feature pos-2" data-at="0.45">
+      <span class="craft-feature-num">02</span>
+      <h3>Jersey lined hood</h3>
+      <p>A soft jersey lined hood and neck tape finish the collar with a quiet, considered comfort.</p>
+    </div>
+    <div class="craft-feature pos-3" data-at="0.75">
+      <span class="craft-feature-num">03</span>
+      <h3>Brushed lining, ribbed cuffs</h3>
+      <p>Brushed interior warmth held in place by ribbed cuffs and hem that keep every gust out.</p>
+    </div>
+  </div>
+  <!-- spacer that gives the pin its scroll length -->
+  <div class="craft-scroll-track"></div>
+</section>
+
+<!-- ============ GALLERY SLIDESHOW ============ -->
+<section class="gallery" id="gallery">
+  <div class="gallery-head">
+    <p class="eyebrow reveal">The Orca, up close</p>
+    <h2 class="section-title reveal">Every angle. Every stitch.</h2>
+  </div>
+
+  <div class="slider">
+    <div class="slider-track" id="sliderTrack">
+
+      <article class="slide">
+        <div class="slide-media">
+          <img src="H22.jpg" alt="Three-quarter view of the Orca hoodie" loading="lazy" />
+        </div>
+        <div class="slide-caption">
+          <h3>Cut &amp; drape</h3>
+          <p>A regular fit with a considered drape, structured enough to hold its shape, relaxed enough to live in.</p>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="slide-media">
+          <video muted loop playsinline preload="metadata" data-autoplay>
+            <source src="fabric video.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="slide-caption">
+          <h3>The hand feel</h3>
+          <p>8.3 oz/yd² of organic cotton on the outside, brushed to a softness you feel the second it touches skin.</p>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="slide-media">
+          <img src="H33.jpg" alt="Back view of the Orca hoodie" loading="lazy" />
+        </div>
+        <div class="slide-caption">
+          <h3>Clean back</h3>
+          <p>An uninterrupted back panel and a jersey lined hood, a silhouette designed to disappear into the everyday.</p>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="slide-media">
+          <video muted loop playsinline preload="metadata" data-autoplay>
+            <source src="h9.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="slide-caption">
+          <h3>In motion</h3>
+          <p>Ribbed cuffs, a weighted hem and drawstrings that fall true. The Orca settles the moment you put it on.</p>
+        </div>
+      </article>
+
+      <article class="slide">
+        <div class="slide-media">
+          <img src="h44.jpg" alt="Folded Orca hoodie with drawstrings" loading="lazy" />
+        </div>
+        <div class="slide-caption">
+          <h3>The details</h3>
+          <p>Metal tipped drawstrings, neck tape and the paw at rest, considered from every fold.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn" id="prevBtn" aria-label="Previous">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="slider-btn" id="nextBtn" aria-label="Next">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECS / MORE FEATURES ============ -->
+<section class="specs" id="specs">
+  <div class="specs-head">
+    <p class="eyebrow reveal">Down to the fibre</p>
+    <h2 class="section-title reveal">Made honestly. Made to last.</h2>
+  </div>
+
+  <div class="specs-grid">
+    <div class="spec-card reveal">
+      <h3>100% organic cotton face</h3>
+      <p>The outer shell is pure organic cotton. Charcoal Melange runs 60% cotton, 40% recycled polyester.</p>
+    </div>
+    <div class="spec-card reveal">
+      <h3>Recycled, brushed interior</h3>
+      <p>Inside, an 80% organic cotton / 20% recycled polyester blend, brushed soft for warmth that breathes.</p>
+    </div>
+    <div class="spec-card reveal">
+      <h3>Substantial weight</h3>
+      <p>8.3 oz/yd² (280 g/m²), and a heavier 10.3 oz/yd² (348 g/m²) in Charcoal Melange.</p>
+    </div>
+    <div class="spec-card reveal">
+      <h3>Built to be worn</h3>
+      <p>Regular fit, raglan sleeves, ribbed cuffs and hem, neck tape, and a jersey lined hood.</p>
+    </div>
+    <div class="spec-card reveal">
+      <h3>Hardware that holds</h3>
+      <p>Drawstrings run through metal eyelets and stoppers, no plastic, no fray, no compromise.</p>
+    </div>
+    <div class="spec-card reveal">
+      <h3>Certified through &amp; through</h3>
+      <p>GOTS &amp; OCS organic cotton, GRS recycled content, OEKO-TEX® STANDARD 100, and PETA-Approved Vegan.</p>
+    </div>
+  </div>
+
+  <div class="cert-strip reveal">
+    <span>GOTS</span><span>OCS</span><span>GRS</span><span>OEKO-TEX® STANDARD 100</span><span>PETA-Approved Vegan</span>
+  </div>
+</section>
+
+<!-- ============ PREORDER FORM ============ -->
+<section class="preorder" id="preorder">
+  <div class="preorder-inner">
+    <p class="eyebrow reveal">Limited first drop</p>
+    <h2 class="section-title reveal">Reserve your Orca.</h2>
+    <p class="preorder-lead reveal">Preorder now and we'll send a confirmation with your reservation number straight to your inbox.</p>
+
+    <form class="preorder-form reveal" id="preorderForm" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="firstName">First name</label>
+          <input type="text" id="firstName" name="firstName" autocomplete="given-name" required />
+        </div>
+        <div class="field">
+          <label for="lastName">Last name</label>
+          <input type="text" id="lastName" name="lastName" autocomplete="family-name" required />
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="why">Why do you want the Orca?</label>
+        <textarea id="why" name="why" rows="4" placeholder="Tell us what draws you to it…"></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Confirm preorder</button>
+      <p class="form-note">By reserving you agree to be contacted about your Orca preorder. No spam, ever.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ SUCCESS MODAL ============ -->
+<div class="modal" id="successModal" aria-hidden="true">
+  <div class="modal-card">
+    <div class="modal-check">
+      <svg viewBox="0 0 52 52" width="52" height="52"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.25"/><path d="M16 27l7 7 14-15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <h3>You're on the list.</h3>
+    <p class="modal-sub" id="modalName">Thanks for reserving the Orca.</p>
+    <div class="modal-ticket">
+      <span class="modal-ticket-label">Your preorder number</span>
+      <span class="modal-ticket-num" id="ticketNum">ORCA-000000</span>
+    </div>
+    <p class="modal-email" id="modalEmail">A confirmation is on its way to your inbox.</p>
+    <button class="modal-close" id="modalClose">Done</button>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-brand">HonterX</span>
+    <span class="footer-line">Orca. The era of the sea is here.</span>
+    <span class="footer-copy">© 2026 HonterX. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- EmailJS SDK (auto preorder emails). Requires internet. -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js?v=2"></script>
+</body>
+</html>
